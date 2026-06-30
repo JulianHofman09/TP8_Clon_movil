@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Instagram Clone RN",
+    "slug": "instagram-clone-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./app/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./app/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuusuario.instagramclonern"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./app/assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.tuusuario.instagramclonern"
+    },
+    "web": { "favicon": "./app/assets/icon.png" },
+    "plugins": ["expo-splash-screen"]
+  }
+}
