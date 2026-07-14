@@ -2,7 +2,7 @@
 // reutilizable desde cualquier pantalla que necesite posts.
 
 import { useState, useEffect, useCallback } from 'react';
-import { fetchCatPosts } from '../../../services/catService';
+import { fetchCatPosts } from '../services/catService';
 
 export default function useCatFeed(initialCount = 12) {
   const [posts, setPosts] = useState([]);
